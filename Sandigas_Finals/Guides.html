@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guides</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Rubik:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Irish+Grover&family=Rubik:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+
+
+    <style>
+        * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        }
+
+        body {
+        font-family: "inter";
+        background: #ffffff;
+        }
+
+        .guides {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        }
+
+        /* Header Styles */
+        .header {
+        background: #000000;
+        border-radius: 0 0 20px 20px;
+        box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+        padding: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        }
+
+        .logo {
+        color: #ffffff;
+        font-family: "Irish Grover";
+        font-size: 24px;
+        font-weight: 600;
+        width: 150px;
+        width: 150px;
+        }
+
+        .nav {
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+        }
+
+        .nav-item {
+        color: #000000;
+        background: #ffffff;
+        border-radius: 10px;
+        padding: 5px 15px;
+        font-size: 16px;
+        cursor: pointer;
+        }
+
+        .nav-item.active {
+        font-weight: 700;
+        font-family: "Inter-Bold", sans-serif;
+        }
+
+        .cart-icon {
+        display: flex;
+        align-items: center;
+        }
+
+        .shopping-cart {
+        width: 28px;
+        height: 28px;
+        }
+
+        /* Main Content Styles */
+        .main-content {
+        flex: 1;
+        padding: 40px 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+        width: 100%;
+        }
+
+        /* Intro Section */
+        .intro-section {
+        text-align: center;
+        margin-bottom: 40px;
+        }
+
+        .page-title {
+        color: #000000;
+        font-size: 32px;
+        font-weight: 400;
+        margin-bottom: 20px;
+        }
+
+        .intro-text {
+        color: #8b8b8b;
+        font-size: 16px;
+        max-width: 732px;
+        margin: 0 auto;
+        }
+
+        /* Guides Grid */
+        .guides-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 40px;
+        margin-top: 40px;
+        }
+
+        .guide-card {
+        background: #f8f8f8;
+        border-radius: 10px;
+        padding: 30px;
+        transition: transform 0.3s ease;
+        }
+
+        .guide-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .guide-title {
+        color: #00ab66;
+        font-size: 32px;
+        font-weight: 400;
+        margin-bottom: 15px;
+        }
+
+        .guide-description {
+        color: #999999;
+        font-size: 16px;
+        line-height: 1.5;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+        .header {
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .nav {
+            gap: 10px;
+        }
+        
+        .guides-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .page-title {
+            font-size: 28px;
+        }
+        
+        .guide-title {
+            font-size: 26px;
+        }
+        }
+
+        @media (max-width: 480px) {
+        .nav {
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .nav-item {
+            width: 100%;
+            text-align: center;
+        }
+        
+        .intro-text, .guide-description {
+            font-size: 14px;
+        }
+        
+        .guide-card {
+            padding: 20px;
+        }
+        }
+    </style>
+
+</head>
+<body>
+        <div class="guides">
+            <header class="header">
+            <div class="logo">Lord Coffin Campany</div>
+            <nav class="nav">
+                <div class="nav-item"><a href="Home.html">Home</a></div>
+                <div class="nav-item active">Guides</div>
+                <div class="nav-item"><a href="About.html">About</a></div>
+                <div class="nav-item"><a href="shop.html">Shop</a></div>
+                <div class="nav-item"><a href="FAQs.html">FAQs</a></div>
+                <div class="nav-item"><a href="Contact.html">Contact</a></div>
+            </nav>
+            <div class="cart-icon">
+                <img class="shopping-cart" src="shopping-cart0.svg" alt="Shopping Cart">
+            </div>
+            </header>
+        
+            <main class="main-content">
+            <section class="intro-section">
+                <h1 class="page-title">Guides</h1>
+                <p class="intro-text">
+                In order to make life easier for you, we've put together a variety of guides 
+                and articles which will make choosing a cardboard coffin easier.
+                </p>
+            </section>
+        
+            <section class="guides-grid">
+                <article class="guide-card">
+                <h2 class="guide-title">Cardboard Coffin Price</h2>
+                <p class="guide-description">
+                    This guide provides two tables which show the types of cardboard coffins
+                    available and the prices. This is a roundup of all the sellers of cardboard
+                    coffins on the internet.
+                </p>
+                </article>
+        
+                <article class="guide-card">
+                <h2 class="guide-title">Cardboard Coffin Costs</h2>
+                <p class="guide-description">
+                    This is a summary of the costs associated with buying a cardboard coffin.
+                </p>
+                </article>
+        
+                <article class="guide-card">
+                <h2 class="guide-title">Cheap Coffins</h2>
+                <p class="guide-description">
+                    A guide to get a cheap coffin and save money.
+                </p>
+                </article>
+        
+                <article class="guide-card">
+                <h2 class="guide-title">Cheapest Coffin You Buy</h2>
+                <p class="guide-description">
+                    A summary of the cheapest coffins available to buy.
+                </p>
+                </article>
+        
+                <article class="guide-card">
+                <h2 class="guide-title">Other Frequently Asked Questions</h2>
+                <p class="guide-description">
+                    The answers to the other frequently asked questions about cardboard coffins
+                </p>
+                </article>
+        
+                <article class="guide-card">
+                <h2 class="guide-title">Bamboo Coffins: A Guide</h2>
+                <p class="guide-description">
+                    A guide to bamboo coffins including information about the material, styles
+                    available, prices, and delivery.
+                </p>
+                </article>
+            </section>
+            </main>
+        </div>
+</body>
+</html>
